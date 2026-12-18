@@ -1,0 +1,27 @@
+#include <stdio.h>
+
+int countEvenNumbers(int numbers[],int length)
+{
+    int count = 0;
+
+    for(int i = 0;i < length;i++)
+    {
+        if(numbers[i] % 2 == 0)
+        {
+            count++;
+        }
+    }
+    return count;
+}
+
+int main()
+{
+    int numbers[8] = {12, 7, 5, 18, 24, 9, 10, 3};
+    int length = 8;
+
+    int result = countEvenNumbers(numbers,length);
+
+    printf("Even Numbers:%d\n",result);
+
+    return 0;
+}
